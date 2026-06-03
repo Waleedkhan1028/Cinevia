@@ -8,4 +8,5 @@ from rest_framework.viewsets import ModelViewSet
 class ReviewViewSet(ModelViewSet):
  queryset =  Review.objects.all()  
  serializer_class = ReviewSerializer  
+ filterset_fields = ['movie'] 
      

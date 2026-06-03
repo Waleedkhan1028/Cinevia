@@ -9,9 +9,9 @@ class Movie(models.Model):
     release_date = models.DateField()
     duration = models.PositiveIntegerField()
     poster = models.ImageField(
-        upload_to='api/movies'
+        upload_to='posters'
     )
-    video = models.FileField(upload_to='api/movie')
+    video = models.FileField(upload_to='movies')
     created_at = models.DateTimeField(auto_now_add=True)
     def __str__(self):
         return f"{self.title}"

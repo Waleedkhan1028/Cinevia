@@ -1,0 +1,6 @@
+# Ignore the entire movies folder and its contents
+media/movies/
+
+# Ignore any stray video files anywhere in the project
+*.mp4
+*.mov
