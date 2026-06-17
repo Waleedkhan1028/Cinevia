@@ -9,4 +9,4 @@ class MovieSerializer(serializers.ModelSerializer):
         
     class Meta:
         model = Movie
-        fields = ['id', 'title', 'poster','video', 'description', 'release_date', 'reviews','average_rating']
+        fields = ['id', 'title', 'poster', 'video', 'description', 'release_date', 'duration', 'reviews', 'average_rating']
